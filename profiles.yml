@@ -1,0 +1,25 @@
+wayfair:
+
+  target: dev
+
+  outputs:
+
+    dev:
+
+      type: snowflake
+
+      account: SSPBASA-BQ48445
+
+      user: FAHAD98
+
+      password: Student@#*2321
+
+      role: ACCOUNTADMIN
+
+      database: ECOMMERCE_DB
+
+      warehouse: ECOM_WH
+
+      schema: STAGING
+
+      threads: 2
